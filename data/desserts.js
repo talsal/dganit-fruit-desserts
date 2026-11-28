@@ -109,7 +109,6 @@ window.SITE = {
     { image: "images/gallery/green-dessert-2.webp", alt: "קינוחי פיסטוק בציפוי ירוק בהיר" },
     { image: "images/gallery/green-dessert-box-2.webp", alt: "קינוחי פיסטוק עם פסים אדומים בקופסה" },
     { image: "images/gallery/green-dessert-paper.webp", alt: "קינוחי פיסטוק עם פסים אדומים על נייר אפייה" },
-    { image: "images/gallery/dessert-cut-nuts.webp", alt: "קינוח בוטנים חצוי בציפוי בז׳, עם קרם ופירורי בוטנים" },
     { image: "images/gallery/caramel.webp", alt: "רוטב קרמל נשפך מכף" },
   ],
 };
