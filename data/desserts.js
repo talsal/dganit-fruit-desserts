@@ -50,9 +50,9 @@ window.SITE = {
     {
       id: "banana",
       name: "קינוח בננה",
-      description: "קרם בננה רך ומתוק בציפוי עדין.",
+      description: "מוס בננה עשיר עם ממרח שוקולד אגוזים ופייטה.",
       image: "images/banana.webp",
-      alt: "שני קינוחי בננה בציפוי צהוב בהיר",
+      alt: "קינוח בננה חצוי, עם מוס בננה ומילוי שוקולד אגוזים",
     },
     {
       id: "blueberry",
@@ -76,6 +76,8 @@ window.SITE = {
     { image: "images/gallery/blueberries-box.webp", alt: "חמישה קינוחי אוכמניות בציפוי כחול בקופסה ורודה" },
     { image: "images/gallery/raspberry-gift-box.webp", alt: "קינוח פטל ורוד בקופסת מתנה שקופה עם סרט ורוד" },
     { image: "images/gallery/strawberry-heart-cut-2.webp", alt: "קינוח תות בצורת לב חצוי, עם קרם לבן ולב ריבת פירות" },
+    { image: "images/gallery/banana-cut.webp", alt: "קינוח בננה חצוי לשניים, עם מוס בננה ומילוי שוקולד אגוזים ופייטה" },
+    { image: "images/gallery/banana-whole.webp", alt: "קינוח בננה שלם בציפוי צהוב עם כתמים חומים, כמו בננה אמיתית" },
     { image: "images/gallery/green-dessert-box.webp", alt: "קופסה עם שישה קינוחי פיסטוק בציפוי ירוק" },
     { image: "images/gallery/all-flavors-box.webp", alt: "קופסה פתוחה עם כל הטעמים: מנגו, תות, בננה, פטל, פול קפה ופיסטוק" },
     { image: "images/gallery/all-flavors-box-2.webp", alt: "שישה קינוחים שונים בקופסה: מנגו, תות, פול קפה, פטל, בננה ופיסטוק" },
@@ -110,5 +112,6 @@ window.SITE = {
     { image: "images/gallery/green-dessert-box-2.webp", alt: "קינוחי פיסטוק עם פסים אדומים בקופסה" },
     { image: "images/gallery/green-dessert-paper.webp", alt: "קינוחי פיסטוק עם פסים אדומים על נייר אפייה" },
     { image: "images/gallery/caramel.webp", alt: "רוטב קרמל נשפך מכף" },
+    { image: "images/gallery/banana-cut-closeup.webp", alt: "תקריב של קינוח בננה חצוי עם מילוי שוקולד" },
   ],
 };
