@@ -36,7 +36,7 @@ window.SITE = {
     {
       id: "raspberry",
       name: "קינוח פטל",
-      description: "קינוח פטל עם קרם וממרח פטל חמצמץ.",
+      description: "מוס פטל עם פירות יער בפנים.",
       image: "images/raspberry.webp",
       alt: "קינוח פטל בצורת פטל עם ציפוי אדום על בסיס זהב",
     },
