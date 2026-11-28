@@ -18,7 +18,6 @@ window.SITE = {
 
   // To add a dessert, copy one block below. `id` = file name of the photo, `image` = path to it.
   // Flavors come from Dganit's flyer. TODO: confirm names/descriptions with her.
-  // TODO: blueberry still uses a placeholder illustration – replace with a real photo.
   desserts: [
     {
       id: "mango",
@@ -58,15 +57,19 @@ window.SITE = {
     {
       id: "blueberry",
       name: "קינוח אוכמניות",
-      // TODO: add a real photo (images/blueberry.webp) and confirm description
       description: "קרם עדין עם אוכמניות, בציפוי סגול-כחלחל.",
-      image: "images/blueberry-placeholder.svg",
-      alt: "איור זמני של קינוח אוכמניות – תמונה אמיתית תתווסף בקרוב",
+      image: "images/blueberry.webp",
+      alt: "קינוחי אוכמניות בציפוי כחול בקופסה ורודה",
     },
   ],
 
   // Photos shown in the gallery strip. TODO: add / replace with more favourites.
   gallery: [
+    { image: "images/gallery/mango-gold-box.webp", alt: "ארבעה קינוחי מנגו צבועים כמו מנגו אמיתי בקופסה מוזהבת" },
+    { image: "images/gallery/blueberries-box.webp", alt: "חמישה קינוחי אוכמניות בציפוי כחול בקופסה ורודה" },
+    { image: "images/gallery/raspberry-gift-box.webp", alt: "קינוח פטל ורוד בקופסת מתנה שקופה עם סרט ורוד" },
+    { image: "images/gallery/strawberry-heart-cut-2.webp", alt: "קינוח תות בצורת לב חצוי, עם קרם לבן ולב ריבת פירות" },
+    { image: "images/gallery/green-dessert-box.webp", alt: "קופסה עם שישה קינוחים בציפוי ירוק" },
     { image: "images/gallery/all-flavors-box.webp", alt: "קופסה פתוחה עם כל הטעמים: מנגו, תות, בננה, פטל, פול קפה וקינוח בציפוי ירוק" },
     { image: "images/gallery/all-flavors-box-2.webp", alt: "שישה קינוחי פירות שונים בקופסה: מנגו, תות, פול קפה, פטל, בננה וקינוח ירוק" },
     { image: "images/gallery/all-flavors-closed-box.webp", alt: "קופסה ורודה סגורה עם שישה קינוחים במגוון טעמים" },
@@ -85,5 +88,21 @@ window.SITE = {
     { image: "images/gallery/coffee-box-flowers-2.webp", alt: "קופסת קינוחי פול קפה עם זר פרחים יבשים ורוד" },
     { image: "images/gallery/coffee-box-flowers-3.webp", alt: "קופסה ורודה עם פרחים יבשים וקינוחי פול קפה" },
     { image: "images/gallery/coffee-box-flowers-4.webp", alt: "קופסה ורודה מקושטת עם קינוחי פול קפה" },
+    { image: "images/gallery/mango-gold-box-2.webp", alt: "קינוחי מנגו צבועים בקופסה מוזהבת" },
+    { image: "images/gallery/mango-box.webp", alt: "שישה קינוחי מנגו בקופסה ורודה עם חלון" },
+    { image: "images/gallery/mango-coating.webp", alt: "קינוחי מנגו בציפוי כתום ליד קערת ציפוי" },
+    { image: "images/gallery/mango-cut-2.webp", alt: "קינוח מנגו חצוי עם קרם לבן ולב מנגו" },
+    { image: "images/gallery/blueberry-closeup.webp", alt: "תקריב של קינוחי אוכמניות בציפוי כחול" },
+    { image: "images/gallery/blueberries-table.webp", alt: "שישה קינוחי אוכמניות כחולים על השולחן" },
+    { image: "images/gallery/blueberry-filling.webp", alt: "מילוי קרם אוכמניות סגול בתבניות" },
+    { image: "images/gallery/raspberries.webp", alt: "שישה קינוחי פטל בציפוי ורוד" },
+    { image: "images/gallery/raspberry-closeup.webp", alt: "תקריב של קינוח פטל ורוד" },
+    { image: "images/gallery/strawberry-heart-cut.webp", alt: "תקריב של קינוח תות חצוי עם לב ריבה" },
+    { image: "images/gallery/green-dessert.webp", alt: "שישה קינוחים בציפוי ירוק על נייר אפייה" },
+    { image: "images/gallery/green-dessert-2.webp", alt: "קינוחים בציפוי ירוק בהיר" },
+    { image: "images/gallery/green-dessert-box-2.webp", alt: "קינוחים ירוקים עם פסים אדומים בקופסה" },
+    { image: "images/gallery/green-dessert-paper.webp", alt: "קינוחים ירוקים עם פסים אדומים על נייר אפייה" },
+    { image: "images/gallery/dessert-cut-nuts.webp", alt: "קינוח חצוי בציפוי בז׳ עם קרם ופירורי אגוזים" },
+    { image: "images/gallery/caramel.webp", alt: "רוטב קרמל נשפך מכף" },
   ],
 };
