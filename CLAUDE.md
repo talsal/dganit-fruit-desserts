@@ -5,7 +5,8 @@ GitHub Pages serves `main` / root, so whatever is pushed to `main` is public wit
 This repo is public: never add private details, keys or personal data.
 
 ## Working with the owner of this repo
-- Reply in Hebrew.
+- Reply in Hebrew: short, plain language. Start every line with a Hebrew word so it renders right-to-left; avoid tables and lines that open with English.
+- After a change, push to `main`, check the live site and say that it is up.
 
 ## Content rules (decided in conversation – keep them)
 - Use only the first name "דגנית" everywhere. Never the family name.
